@@ -1,0 +1,14 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": [
+    "Extends the shared Renovate configuration of the organisation.",
+    "Dependency updates run on weekends only, with at most two open PRs at a time."
+  ],
+  "labels": ["dependencies"],
+  "timezone": "Europe/Berlin",
+  "schedule": ["every weekend"],
+  "prConcurrentLimit": 2,
+  "prHourlyLimit": 2,
+  "dependencyDashboard": true,
+  "rebaseWhen": "conflicted"
+}
